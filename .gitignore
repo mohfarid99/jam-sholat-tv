@@ -1,0 +1,9 @@
+/build/
+*.class
+*.apk
+*.jks
+*.keystore
+.env
+.env.*
+__pycache__/
+/res/raw/adhan_alafasy.ogg

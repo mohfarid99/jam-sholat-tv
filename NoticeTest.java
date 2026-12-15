@@ -1,0 +1,2 @@
+package id.naufal.jamsholattv;
+class NoticeTest {public static void main(String[] args){if(!Notice.active(1000,2000,true)||Notice.active(2000,2000,true)||Notice.active(1000,2000,false))throw new AssertionError("notice boundaries");if(!Notice.title(true,5).equals("It is time for Maghrib")||!Notice.title(false,0).equals("Saatnya salat Subuh"))throw new AssertionError("localized notice");System.out.println("PASS: prayer message, language and expiry");}}
