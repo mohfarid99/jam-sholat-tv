@@ -1,4 +1,4 @@
-# Jam Sholat TV 3.6
+# Jam Sholat TV 3.7
 
 Aplikasi native Android TV 8+ (diuji di TCL Android 9). Pilih lokasi, rekaman muazin, dan wallpaper dari menu Pengaturan. Bacaan berganti tiap 20 detik. Ada 10 tema, lima susunan jadwal, lima latar, dan mode campuran, hadis saja, atau ayat saja. Jam perangkat ditampilkan dalam zona kota terpilih. Jadwal salat diambil langsung dari [Bimas Islam Kemenag](https://bimasislam.kemenag.go.id/jadwalshalat), lalu cache bulan berjalan dan berikutnya untuk penggunaan offline. Jika data belum ada, aplikasi tidak menggantinya dengan perkiraan dan tidak menjadwalkan azan dari jadwal yang tidak tersedia. Syuruq (Terbit) dan Duha ditampilkan, tetapi bukan pemicu azan.
 
@@ -40,3 +40,6 @@ Pengaturan Bahasa Indonesia/English mengubah label utama. Teks terjemah bacaan t
 
 ## Repositori dan aset lokal
 Mode Qur’an dengan audio belum diimplementasikan. Rekaman Al-Afasy dari YouTube (`res/raw/adhan_alafasy.ogg`) disimpan hanya di perangkat lokal dan tidak disertakan di Git. Tanpa file tersebut, pilihan Al-Afasy memakai rekaman azan bawaan. Build, APK dan signing key tidak disimpan di Git.
+
+## Pembaruan dari GitHub
+Menu **Perbarui dari GitHub** membaca GitHub Releases repo privat dengan fine-grained token `Contents: Read` yang dimasukkan sekali dan tidak disimpan. APK harus lebih baru, nama paket sama, dan sertifikat penandatangan sama; pemasangan dikonfirmasi oleh Android. APK rilis tidak memuat rekaman Al-Afasy yang belum berlisensi redistribusi. TV yang sudah menerima rekaman pribadi menyimpannya di penyimpanan aplikasi agar tetap tersedia setelah update. Versi lokal 3.7 memakai potongan 00:24.32–02:57.77 pada video sumber.

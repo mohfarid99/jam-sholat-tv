@@ -1,0 +1,2 @@
+package id.naufal.jamsholattv;
+class UpdateTest {public static void main(String[] a){if(!UpdateRules.approved("id.naufal.jamsholattv",12,11,true)||UpdateRules.approved("other.app",12,11,true)||UpdateRules.approved("id.naufal.jamsholattv",11,11,true)||UpdateRules.approved("id.naufal.jamsholattv",12,11,false))throw new AssertionError("update checks");System.out.println("PASS: update package, version, signing identity");}}
